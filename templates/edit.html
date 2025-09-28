@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>STUDENTS INFORMATION</title>
+  <link rel="stylesheet" href="/static/styles/edit.css">
+   <script src="/static/js/edit.js"></script>
+  
+  
+</head>
+<body>
+  <form action="" method="post">
+    <div class="container">
+      <p><a href="{{url_for('view')}}">GO BACK</a></p>
+      <h2>UPDATE THE MARKLIST</h2>
+
+      <!-- Student Info -->
+      <label for="name">STUDENT NAME:</label>
+      <input type="text" id="name" name="name" placeholder="Enter name" value="{{datas['name']}}"  required>  <br>
+      <br>
+
+      <label for="reg_no">REGISTER NUMBER:</label>
+      <input type="text" id="reg_no" name="reg_no" placeholder="Enter register number" value="{{datas['reg_no']}}" required><br>
+      <br>
+
+      <!-- Marks Inputs -->
+      <label for="tamil">TAMIL</label>
+      <input type="number" id="tamil" name="tamil" placeholder="Enter tamil marks" value="{{datas['tamil']}}" required><br>
+      <br>
+
+      <label for="english">ENGLISH</label>
+      <input type="number" id="english"  name="english" placeholder="Enter english marks" value="{{datas['english']}}" required><br>
+      <br>
+
+      <label for="maths">MATHS</label>
+      <input type="number" id="maths"  name="maths" placeholder="Enter maths marks" value="{{datas['maths']}}" required><br>
+      <br>
+
+      <label for="science">SCIENCE</label>
+      <input type="number" id="science" name="science" placeholder="Enter science marks" value="{{datas['science']}}" required><br>
+      <br>
+
+      <label for="social">SOCIAL SCIENCE </label>
+      <input type="number" id="social" name="social" placeholder="Enter social marks" value="{{datas['social']}}" required><br>
+      <br>
+
+      <label for="total">TOTAL MARK</label>
+      <input type="text" id="total" name="total"><br>
+      <br>
+
+      <label for="average">AVERAGE NUMBER </label>
+      <input type="text" id="average"  name="average"><br>
+      <br>
+
+
+      <button class="btn" onclick="validateMarks()">UPDATE</button>
+    </div>
+  </form>
+</body>
+</html>

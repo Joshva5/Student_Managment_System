@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN PAGE</title>
+    <link rel="stylesheet" href="/static/styles/login.css">
+
+
+
+    {% if error %}
+    <script>
+        alert("{{ error }}");
+    </script>
+    {% endif %}
+    
+</head>
+<body class="body_1">
+    <form action="/login" method="post">
+    <h1 class="sam">LOGIN </h1><br>
+        <div id="sample">
+           <label for="username">USERNAME</label>
+            <input type="text" name="username" id="username" placeholder="Enter the  username" required><br>
+            <br>
+
+            <label for="password">PASSWORD</label>
+            <input type="password" name="password" id="password" placeholder="Enter the password" required><br>
+            <br>
+
+
+            <button class="btn" type="submit" name="login" id="submit">LOGIN</button>
+        </div>
+        <h4>Account register:</h4><a href="{{url_for('register')}}">REGISTER</a>
+    </form>
+    
+
+    
+    
+</body>
+</html>

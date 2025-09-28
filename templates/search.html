@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>STUDENTS INFORMATION</title>
+  <link rel="stylesheet" href="/static/styles/search.css">
+  <script src="/static/js/search.js">
+  </script>
+
+</head>
+<body>
+    
+    <div class="container">
+        <p><a href="{{url_for('back')}}">GO BACK</a></p>
+    <a href="{{url_for('login')}}"></a>
+    <h1>Welcome {{session['username']}}</h1>
+
+    
+    <h2>Student Marklist</h2>
+    
+
+    <form action="/search" method="post">
+        <label for="reg">REGISTER NUMBER:</label>
+        <select name="reg" id="reg">
+            <option value="">--Select the Option--</option>
+            <option value="equal_to" {% if reg == 'equal_to' %}selected{% endif %}>Equal to</option>
+            <option value="lesser_than" {% if reg == 'lesser_than' %}selected{% endif %}>Lesser than</option>
+            <option value="greater_than" {% if reg == 'greater_than' %}selected{% endif %}>Greater than</option>
+        </select>
+        <input type="number" id="reg_search" name="reg_search" placeholder="Enter the register" value="{{ reg_search }}" required>  
+        <br><br>
+    
+        <label for="marks">MARKS:</label>
+        <select name="marks" id="marks">
+            <option value="">--Select the Option--</option>
+            <option value="tamil" {% if marks == 'tamil' %}selected{% endif %}>Tamil</option>
+            <option value="english" {% if marks == 'english' %}selected{% endif %}>English</option>
+            <option value="maths" {% if marks == 'maths' %}selected{% endif %}>Maths</option>
+            <option value="science" {% if marks == 'science' %}selected{% endif %}>Science</option>
+            <option value="social" {% if marks == 'social' %}selected{% endif %}>Social Science</option>
+        </select>
+    
+        <select name="marks_condition" id="marks_condition">
+            <option value="">--Select the Option--</option>
+            <option value="equal_to" {% if marks_condition == 'equal_to' %}selected{% endif %}>Equal to</option>
+            <option value="lesser_than" {% if marks_condition == 'lesser_than' %}selected{% endif %}>Lesser than</option>
+            <option value="greater_than" {% if marks_condition == 'greater_than' %}selected{% endif %}>Greater than</option>
+        </select>
+        <input type="number" id="marks_search" name="marks_search" placeholder="Enter the number" value="{{ marks_search }}" required>  
+        <br><br>
+    
+        <button class="btn" type="submit">SEARCH</button>
+    </form>
+    
+    <br>
+    
+    {% if datas %}
+    <table border="1">
+        <tr>
+            <th>NAME</th>
+            <th>REGISTER NUMBER</th>
+            <th>{{ selected_marks | capitalize }}</th>
+        </tr>
+        {% for data in datas %}
+            <tr>
+                <td>{{ data['name'] }}</td>
+                <td>{{ data['reg_no'] }}</td>
+                <td>{{ data[selected_marks]}}</td>
+            </tr>
+        {% endfor %}
+    </table>
+{% else %}
+    <p>No Students Found!</p>
+{% endif %}
+
+ </div>   
+</body>
+</html>
+      

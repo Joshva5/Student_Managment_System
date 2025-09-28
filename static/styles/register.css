@@ -1,0 +1,95 @@
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #667eea, #764ba2);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Form container */
+form {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    width: 350px;
+}
+
+/* Form title */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+/* Input labels */
+label {
+    font-weight: bold;
+    color: #1e40af;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+button.register,
+button.btn {
+    width: 48%;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button.register {
+    background-color: #2563eb;
+    color: white;
+}
+
+button.register:hover {
+    background-color: #1d4ed8;
+}
+
+button.btn {
+    background-color: #f87171;
+    color: white;
+}
+
+button.btn:hover {
+    background-color: #ef4444;
+}
+
+/* Login link */
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #1e3a8a;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    form {
+        width: 90%;
+    }
+}

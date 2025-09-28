@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTER PAGE</title>
+
+    <script src="/static/js/register.js"></script>
+    <link rel="stylesheet" href="/static/styles/register.css">
+    {% if error %}
+    <script>
+        alert("{{ error }}");
+    </script>
+    {% endif %}
+</head>
+<body>
+    <form action="/register" method="post" onclick="validateForm()">
+    <h1>REGISTER PAGE</h1><br>
+        <div>
+  
+            <label for="username">USERNAME</label>
+            <input type="text" name="username" id="username" placeholder="Enter the  username" required><br>
+            <br>
+
+            <label for="password">PASSWORD</label>
+            <input type="password" name="password" id="password" placeholder="Enter the password" required><br>
+            <br>
+
+            <label for="email">EMAIL</label>
+            <input type="text" name="email" id="email" placeholder="Enter the email" required><br>
+            <br>
+
+
+            <button  class="register" type="submit" name="register" id="reg_no">REGISTER</button>
+            <button class="btn" type="reset" name="reset" id="reset">Reset</button>
+            <br>
+            <br>
+
+            <h4>Continue To Login:</h4><a href="{{url_for('login')}}">LOGIN</a>
+
+
+
+
+        </div>
+    </form> 
+    
+
+</body>
+</html>

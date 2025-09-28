@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>STUDENTS INFORMATION</title>
+  <link rel="stylesheet" href="/static/styles/view.css">
+  
+</head>
+<body>
+  <div class="container">
+    <a href="{{url_for('login')}}"></a>
+    <h1>Welcome {{session['username']}}</h1>
+
+    
+    <h2>Student Marklist</h2>
+    <p><a href="{{url_for('add')}}">ADD</a></p>
+    <p><a href="{{url_for('search')}}">SEARCH</a></p>
+    <br>
+    <br>
+
+    <table name "view_lists" border="1" >
+      <tr name = "view_list">
+          <th>ID</th>
+          <th>NAME</th>
+          <th>REGISTER NUMBER</th>
+          <th>TAMIL</th> 
+          <th>ENGLISH</th>
+          <th>MATHS</th>
+          <th>SCIENCE</th>
+          <th>SOCIAL SCIENCE</th>
+          <th>TOTAL</th>
+          <th>AVERAGE</th>
+          <th>EDIT</th>
+          <th>DELETE</th>
+          <th>
+           <form action="/delete_all" method="GET" onsubmit="return confirm('Are you sure to delete ALL records?');">
+                <button type="submit" style="background-color: red; color: white;">DELETE ALL</button>
+            </form></th>
+      </tr>
+      {% for data in datas %}
+          <tr>
+            <td>{{data['id']}}</td>
+            <td>{{data['name']}}</td>
+            <td>{{data['reg_no']}}</td>
+            <td>{{data['tamil']}}</td>
+            <td>{{data['english']}}</td>
+            <td>{{data['maths']}}</td>
+            <td>{{data['science']}}</td>
+            <td>{{data['social']}}</td>
+            <td>{{data['total']}}</td>
+            <td>{{data["average"]}}</td> 
+            <td><a href="{{url_for('edit',id=data['id'])}}">EDIT</a></td>
+            <td><a href="{{url_for('delete',id=data['id'])}}">DELETE</a></td>
+        </tr>
+      {% endfor %}
+    </table>
+    <br>
+    <br>
+
+
+    <a href="{{url_for('logout')}}">LOGOUT</a>
+  </div>
+</body>
+</html>

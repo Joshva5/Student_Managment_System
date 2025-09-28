@@ -1,0 +1,99 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to right, #667eea, #764ba2);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 95%;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #1e3a8a;
+    text-align: center;
+}
+
+h2 {
+    color: #2563eb;
+    margin-top: 40px;
+    text-align: center;
+}
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 15px;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #1e40af;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+}
+
+td {
+    background-color: #f9fafb;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: #dc2626;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #b91c1c;
+}
+
+form {
+    margin: 0;
+}
+
+/* Logout and navigation styling */
+a[href*="logout"],
+a[href*="add"],
+a[href*="search"] {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #1d4ed8;
+    color: white;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+a[href*="logout"]:hover,
+a[href*="add"]:hover,
+a[href*="search"]:hover {
+    background-color: #1e40af;
+}

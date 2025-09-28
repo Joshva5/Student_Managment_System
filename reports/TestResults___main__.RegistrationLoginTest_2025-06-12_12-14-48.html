@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unittest Results</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12">
+                <h2 class="text-capitalize">Unittest Results</h2>
+                <p class='attribute'><strong>Start Time: </strong>2025-06-12 12:14:48</p>
+                <p class='attribute'><strong>Duration: </strong>29.45 s</p>
+                <p class='attribute'><strong>Summary: </strong>Total: 5, Pass: 3, Error: 2</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xs-12 col-sm-10 col-md-10">
+                <table class='table table-hover table-responsive'>
+                    <thead>
+                        <tr>
+                            <th>__main__.RegistrationLoginTest</th>
+                            <th>Status</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class='success'>
+                            <td class="col-xs-10">test_1_register_invalid_user</td>
+                            <td class="col-xs-1">
+                                <span class="label label-success" style="display:block;width:40px;">Pass</span>
+                            </td>
+                            <td class="col-xs-1">
+                                <button class="btn btn-default btn-xs">View</button>
+                            </td>
+                        </tr>
+                        <tr style="display:none;">
+                            <td class="col-xs-9" colspan="3"><p>Alert found with text: Username must be at least 7 characters long.
+</p>
+                            </td>
+                        </tr>
+                        <tr class='warning'>
+                            <td class="col-xs-10">test_2_register_random_user</td>
+                            <td class="col-xs-1">
+                                <span class="label label-warning" style="display:block;width:40px;">Error</span>
+                            </td>
+                            <td class="col-xs-1">
+                                <button class="btn btn-default btn-xs">View</button>
+                            </td>
+                        </tr>
+                        <tr style="display:none;">
+                            <td class="col-xs-9" colspan="3"><p style="color:maroon;">UnexpectedAlertPresentException: Alert Text: Email must be a valid Gmail address.
+Message: unexpected alert open: {Alert text : Email must be a valid Gmail address.}
+  (Session info: chrome=133.0.6943.127)
+Stacktrace:
+	GetHandleVerifier [0x00007FF703F1C6A5+28789]
+	(No symbol) [0x00007FF703E85B20]
+	(No symbol) [0x00007FF703D18F9A]
+	(No symbol) [0x00007FF703DC042B]
+	(No symbol) [0x00007FF703D97103]
+	(No symbol) [0x00007FF703D5FFC0]
+	(No symbol) [0x00007FF703D61273]
+	GetHandleVerifier [0x00007FF704261AED+3458237]
+	GetHandleVerifier [0x00007FF70427829C+3550316]
+	GetHandleVerifier [0x00007FF70426DB9D+3507565]
+	GetHandleVerifier [0x00007FF703FE2C6A+841274]
+	(No symbol) [0x00007FF703E909EF]
+	(No symbol) [0x00007FF703E8CB34]
+	(No symbol) [0x00007FF703E8CCD6]
+	(No symbol) [0x00007FF703E7C119]
+	BaseThreadInitThunk [0x00007FFF1E38259D+29]
+	RtlUserThreadStart [0x00007FFF1EE0AF58+40]
+</p><p style="color:maroon;">Traceback (most recent call last):
+  File "c:\Flask\test_login.py", line 58, in test_2_register_random_user
+    self.assertIn("login", driver.current_url)
+                           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kings\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 579, in current_url
+    return self.execute(Command.GET_CURRENT_URL)["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kings\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 448, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\kings\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 231, in check_response
+    raise exception_class(message, screen, stacktrace, alert_text)  # type: ignore[call-arg]  # mypy is not smart enough here
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+selenium.common.exceptions.UnexpectedAlertPresentException: Alert Text: Email must be a valid Gmail address.
+Message: unexpected alert open: {Alert text : Email must be a valid Gmail address.}
+  (Session info: chrome=133.0.6943.127)
+Stacktrace:
+	GetHandleVerifier [0x00007FF703F1C6A5+28789]
+	(No symbol) [0x00007FF703E85B20]
+	(No symbol) [0x00007FF703D18F9A]
+	(No symbol) [0x00007FF703DC042B]
+	(No symbol) [0x00007FF703D97103]
+	(No symbol) [0x00007FF703D5FFC0]
+	(No symbol) [0x00007FF703D61273]
+	GetHandleVerifier [0x00007FF704261AED+3458237]
+	GetHandleVerifier [0x00007FF70427829C+3550316]
+	GetHandleVerifier [0x00007FF70426DB9D+3507565]
+	GetHandleVerifier [0x00007FF703FE2C6A+841274]
+	(No symbol) [0x00007FF703E909EF]
+	(No symbol) [0x00007FF703E8CB34]
+	(No symbol) [0x00007FF703E8CCD6]
+	(No symbol) [0x00007FF703E7C119]
+	BaseThreadInitThunk [0x00007FFF1E38259D+29]
+	RtlUserThreadStart [0x00007FFF1EE0AF58+40]
+
+</p>
+                            </td>
+                        </tr>
+                        <tr class='warning'>
+                            <td class="col-xs-10">test_3_login_valid_user</td>
+                            <td class="col-xs-1">
+                                <span class="label label-warning" style="display:block;width:40px;">Error</span>
+                            </td>
+                            <td class="col-xs-1">
+                                <button class="btn btn-default btn-xs">View</button>
+                            </td>
+                        </tr>
+                        <tr style="display:none;">
+                            <td class="col-xs-9" colspan="3"><p style="color:maroon;">UnexpectedAlertPresentException: Alert Text: Go to Registration
+Message: unexpected alert open: {Alert text : Go to Registration}
+  (Session info: chrome=133.0.6943.127)
+Stacktrace:
+	GetHandleVerifier [0x00007FF703F1C6A5+28789]
+	(No symbol) [0x00007FF703E85B20]
+	(No symbol) [0x00007FF703D18F9A]
+	(No symbol) [0x00007FF703DC042B]
+	(No symbol) [0x00007FF703D97103]
+	(No symbol) [0x00007FF703D5FFC0]
+	(No symbol) [0x00007FF703D61273]
+	GetHandleVerifier [0x00007FF704261AED+3458237]
+	GetHandleVerifier [0x00007FF70427829C+3550316]
+	GetHandleVerifier [0x00007FF70426DB9D+3507565]
+	GetHandleVerifier [0x00007FF703FE2C6A+841274]
+	(No symbol) [0x00007FF703E909EF]
+	(No symbol) [0x00007FF703E8CB34]
+	(No symbol) [0x00007FF703E8CCD6]
+	(No symbol) [0x00007FF703E7C119]
+	BaseThreadInitThunk [0x00007FFF1E38259D+29]
+	RtlUserThreadStart [0x00007FFF1EE0AF58+40]
+</p><p style="color:maroon;">Traceback (most recent call last):
+  File "c:\Flask\test_login.py", line 68, in test_3_login_valid_user
+    self.assertIn("view", driver.current_url)
+                          ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kings\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 579, in current_url
+    return self.execute(Command.GET_CURRENT_URL)["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kings\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 448, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\kings\AppData\Local\Programs\Python\Python312\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 231, in check_response
+    raise exception_class(message, screen, stacktrace, alert_text)  # type: ignore[call-arg]  # mypy is not smart enough here
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+selenium.common.exceptions.UnexpectedAlertPresentException: Alert Text: Go to Registration
+Message: unexpected alert open: {Alert text : Go to Registration}
+  (Session info: chrome=133.0.6943.127)
+Stacktrace:
+	GetHandleVerifier [0x00007FF703F1C6A5+28789]
+	(No symbol) [0x00007FF703E85B20]
+	(No symbol) [0x00007FF703D18F9A]
+	(No symbol) [0x00007FF703DC042B]
+	(No symbol) [0x00007FF703D97103]
+	(No symbol) [0x00007FF703D5FFC0]
+	(No symbol) [0x00007FF703D61273]
+	GetHandleVerifier [0x00007FF704261AED+3458237]
+	GetHandleVerifier [0x00007FF70427829C+3550316]
+	GetHandleVerifier [0x00007FF70426DB9D+3507565]
+	GetHandleVerifier [0x00007FF703FE2C6A+841274]
+	(No symbol) [0x00007FF703E909EF]
+	(No symbol) [0x00007FF703E8CB34]
+	(No symbol) [0x00007FF703E8CCD6]
+	(No symbol) [0x00007FF703E7C119]
+	BaseThreadInitThunk [0x00007FFF1E38259D+29]
+	RtlUserThreadStart [0x00007FFF1EE0AF58+40]
+
+</p>
+                            </td>
+                        </tr>
+                        <tr class='success'>
+                            <td class="col-xs-10">test_4_login_invalid_user</td>
+                            <td class="col-xs-1">
+                                <span class="label label-success" style="display:block;width:40px;">Pass</span>
+                            </td>
+                            <td class="col-xs-1">
+                                <button class="btn btn-default btn-xs">View</button>
+                            </td>
+                        </tr>
+                        <tr style="display:none;">
+                            <td class="col-xs-9" colspan="3"><p>Alert found with text: Go to Registration
+</p>
+                            </td>
+                        </tr>
+                        <tr class='success'>
+                            <td class="col-xs-10">test_5_login_invalid_password</td>
+                            <td class="col-xs-1">
+                                <span class="label label-success" style="display:block;width:40px;">Pass</span>
+                            </td>
+                            <td class="col-xs-1">
+                                <button class="btn btn-default btn-xs">View</button>
+                            </td>
+                        </tr>
+                        <tr style="display:none;">
+                            <td class="col-xs-9" colspan="3"><p>Alert found with text: Go to Registration
+</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                Total: 5, Pass: 3, Error: 2 -- Duration: 29.45 s
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $('td').on('click', '.btn', function(e){
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                var $this = $(this);
+                var $nextRow = $this.closest('tr').next('tr');
+                $nextRow.slideToggle("fast");
+                $this.text(function(i, text){
+                    if (text === 'View') {
+                        return 'Hide';
+                    } else {
+                        return 'View';
+                    };
+                });
+            });
+        });
+    </script>
+</body>
+</html
