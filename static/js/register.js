@@ -13,6 +13,25 @@ function validateForm() {
   const specialCharRegex = /[!@#$%^&*()_+]/;
   const numberRegex = /[0-9]/;
 
+  
+  if (!values.username) {
+    alert("Enter the Username");
+    clearAndFocus('username');
+    return false;
+  }
+  if (!values.password) {
+    alert("Enter the Password");
+    clearAndFocus('password');
+    return false;
+  }
+  if (!values.email) {
+    alert("Enter the Email");
+    clearAndFocus('email');
+    return false;
+  }
+
+
+
   if (!usernameRegex.test(values.username)) {
     alert("Username must be at least 7 characters long.");
     clearAndFocus('username');

@@ -33,36 +33,7 @@ def random_email():
     emai_cre = ''.join(random.choices(string.ascii_lowercase + string.digits, k = 8))
     return f"{emai_cre}.@gmail.com"
 
-# def random_user():
-#     user_crt = ''.join(random.choices(string.ascii_uppercase + string.ascii_lowercase + string.digits, k = 8))
-#     return user_crt
-
-# def random_pass():
-#     specials = "!@#$%^&*()_+-=[]{}|;:,.<>?/"
-#     digits = string.digits
-#     lowers = string.ascii_lowercase
-#     uppers = string.ascii_uppercase
-
-#     # Rule 1: First character uppercase
-#     first_char = random.choice(uppers)
-
-#     # Ensure at least 1 special and 1 digit
-#     special_char = random.choice(specials)
-#     digit_char = random.choice(digits)
-   
-#     # Remaining characters (5 left for total 8)
-#     remaining_chars = ''.join(random.choices(lowers + uppers + digits + specials, k=5))
-
-#     # Shuffle everything except first char
-#     middle = list(remaining_chars + special_char + digit_char )
-#     random.shuffle(middle)
-
-#     return first_char + ''.join(middle)
-
-
 email_id = random_email()
-# user = random_user()
-# pas = random_pass()
 
 
 #step7: add the register form"
@@ -109,17 +80,6 @@ try:
 except NoAlertPresentException:
     print("No alert open")
 
-
-# def random_name():
-#     name_crt = ''.join(random.choices(string.ascii_uppercase[0] + string.ascii_lowercase, k = 8))
-#     return name_crt
-
-# def random_reg():
-#     reg_crt = ''.join(random.choices(string.digits, k = 3 ))
-#     return reg_crt
-
-# name = random_name()
-# register  = random_reg()
 
 # to fill the empty box
 driver.find_element(By.ID,"name").send_keys("Rravi") 
